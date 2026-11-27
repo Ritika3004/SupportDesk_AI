@@ -411,9 +411,7 @@ async def publish_gap(
     db: AsyncSession = Depends(get_tenant_db),
 ) -> Document:
     if "[[ADMIN:" in body.content:
-        raise HTTPException(
-            422, "Fill in every [[ADMIN: ...]] placeholder first"
-        )
+        raise HTTPException(422, "Fill in every [[ADMIN: ...]] placeholder first")
     slug = "-".join(
         w for w in "".join(c if c.isalnum() else " " for c in body.title.lower()).split()
     )[:60]
