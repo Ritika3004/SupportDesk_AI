@@ -1,0 +1,50 @@
+{"id": "q01", "question": "How many days do I have to return an item?", "expected_answer": "Most items can be returned within 30 days of the delivery date for a full refund.", "sources": ["returns-policy.md"]}
+{"id": "q02", "question": "When does the return window start?", "expected_answer": "On the day the carrier marks the order as delivered.", "sources": ["returns-policy.md"]}
+{"id": "q03", "question": "Can I return a gift card?", "expected_answer": "No. Gift cards cannot be returned.", "sources": ["returns-policy.md", "orders-faq.md"]}
+{"id": "q04", "question": "Can I return swimwear I already opened?", "expected_answer": "No. Opened underwear or swimwear cannot be returned or exchanged.", "sources": ["returns-policy.md"]}
+{"id": "q05", "question": "What happens if I return shoes that look worn?", "expected_answer": "Items showing signs of wear may receive a partial refund of up to 50 percent of the item price.", "sources": ["returns-policy.md"]}
+{"id": "q06", "question": "How do I start a return?", "expected_answer": "Sign in, open Order History, select the order and choose Return items; a prepaid label is emailed within 1 hour.", "sources": ["returns-policy.md"]}
+{"id": "q07", "question": "How long do I have to drop off my return package after printing the label?", "expected_answer": "Within 7 days of printing the label.", "sources": ["returns-policy.md"]}
+{"id": "q08", "question": "Is return shipping free?", "expected_answer": "Free for US customers; international returns have a 7.95 USD fee deducted from the refund.", "sources": ["returns-policy.md"]}
+{"id": "q09", "question": "How long does it take to get my refund after you receive the return?", "expected_answer": "Refunds are processed within 5 business days, plus 3 to 10 business days for the bank to show the credit.", "sources": ["returns-policy.md"]}
+{"id": "q10", "question": "Do exchanges for a different size cost anything?", "expected_answer": "No, exchanges for a different size are always free.", "sources": ["returns-policy.md"]}
+{"id": "q11", "question": "What if the exchange item is out of stock?", "expected_answer": "A refund is issued instead.", "sources": ["returns-policy.md"]}
+{"id": "q12", "question": "Can I still return something 40 days after delivery?", "expected_answer": "Not for a refund; support may offer store credit up to 45 days after delivery at its discretion.", "sources": ["returns-policy.md"]}
+{"id": "q13", "question": "What time do I need to order by for same-day shipping?", "expected_answer": "Before 2 PM Eastern Time on a business day.", "sources": ["shipping-policy.md"]}
+{"id": "q14", "question": "How long does standard shipping take?", "expected_answer": "3 to 5 business days.", "sources": ["shipping-policy.md"]}
+{"id": "q15", "question": "How much do I need to spend for free shipping?", "expected_answer": "Standard shipping is free on orders of 50 USD or more.", "sources": ["shipping-policy.md"]}
+{"id": "q16", "question": "How much does express shipping cost?", "expected_answer": "14.99 USD for 1 to 2 business days.", "sources": ["shipping-policy.md"]}
+{"id": "q17", "question": "Do you offer next-day delivery?", "expected_answer": "Yes, for orders placed before 12 PM Eastern in eligible ZIP codes, for 24.99 USD.", "sources": ["shipping-policy.md"]}
+{"id": "q18", "question": "How long does international delivery take and what does it cost?", "expected_answer": "7 to 14 business days for a flat 19.99 USD.", "sources": ["shipping-policy.md"]}
+{"id": "q19", "question": "Who pays import duties on international orders?", "expected_answer": "The customer is responsible for import duties and taxes.", "sources": ["shipping-policy.md"]}
+{"id": "q20", "question": "Which carrier do you use for international orders?", "expected_answer": "DHL.", "sources": ["shipping-policy.md"]}
+{"id": "q21", "question": "My tracking hasn't updated in a week, what should I do?", "expected_answer": "If tracking hasn't updated for 5 business days, contact support; they open a carrier claim and send a replacement or refund.", "sources": ["shipping-policy.md"]}
+{"id": "q22", "question": "Can I change my shipping address after ordering?", "expected_answer": "Yes within 1 hour of placing the order from Order History; after that it can't be changed but the carrier can be asked to redirect.", "sources": ["shipping-policy.md"]}
+{"id": "q23", "question": "Do you ship to P.O. boxes in Canada?", "expected_answer": "No, P.O. boxes outside the United States are not supported.", "sources": ["shipping-policy.md"]}
+{"id": "q24", "question": "Can I cancel my order after it has shipped?", "expected_answer": "No. Orders can only be cancelled while Placed; shipped orders can be returned after delivery.", "sources": ["orders-faq.md"]}
+{"id": "q25", "question": "Can I add an item to an order I already placed?", "expected_answer": "No, place a new order instead.", "sources": ["orders-faq.md"]}
+{"id": "q26", "question": "I got the wrong item in my package. What do I do?", "expected_answer": "Contact support within 14 days of delivery with a photo and packing slip; the correct item ships free by express.", "sources": ["orders-faq.md"]}
+{"id": "q27", "question": "One item is missing from my order.", "expected_answer": "Orders can ship in multiple boxes; if still missing 2 days after the last box arrives, contact support.", "sources": ["orders-faq.md"]}
+{"id": "q28", "question": "Do you give price adjustments if something goes on sale?", "expected_answer": "Yes, within 7 days of purchase, once per order, excluding flash sales and clearance.", "sources": ["orders-faq.md"]}
+{"id": "q29", "question": "Do gift cards expire?", "expected_answer": "No, digital gift cards never expire.", "sources": ["orders-faq.md"]}
+{"id": "q30", "question": "What are the possible order statuses?", "expected_answer": "Placed, Shipped, Delivered, Cancelled, and Returned.", "sources": ["orders-faq.md"]}
+{"id": "q31", "question": "Do you accept PayPal?", "expected_answer": "Yes, PayPal is accepted.", "sources": ["payments-billing.md"]}
+{"id": "q32", "question": "Can I pay with Bitcoin?", "expected_answer": "No, cryptocurrency is not accepted.", "sources": ["payments-billing.md"]}
+{"id": "q33", "question": "When is my card actually charged?", "expected_answer": "Authorized at order time and charged when the order ships.", "sources": ["payments-billing.md"]}
+{"id": "q34", "question": "Can I pay in installments?", "expected_answer": "Yes, orders between 35 and 1,000 USD can be paid in 4 interest-free Klarna installments.", "sources": ["payments-billing.md"]}
+{"id": "q35", "question": "Can I use two promo codes on one order?", "expected_answer": "No, only one promo code per order.", "sources": ["payments-billing.md"]}
+{"id": "q36", "question": "I see a pending charge that I don't recognise, what is it?", "expected_answer": "Pending authorizations may appear for up to 7 days and drop off automatically; duplicate completed charges should be reported to support.", "sources": ["payments-billing.md"]}
+{"id": "q37", "question": "Where can I download an invoice?", "expected_answer": "From the order details page in Order History.", "sources": ["payments-billing.md"]}
+{"id": "q38", "question": "My jacket arrived damaged, what are my options?", "expected_answer": "Report within 7 days with photos for a free replacement or full refund; no need to return the damaged item.", "sources": ["warranty-damaged-items.md"]}
+{"id": "q39", "question": "How long is the warranty on boots?", "expected_answer": "Footwear has a 1-year limited warranty against manufacturing defects.", "sources": ["warranty-damaged-items.md"]}
+{"id": "q40", "question": "What is the warranty period for backpacks?", "expected_answer": "2 years.", "sources": ["warranty-damaged-items.md"]}
+{"id": "q41", "question": "How do I file a warranty claim?", "expected_answer": "Contact support with your order number, photos of the defect and a description; claims are reviewed within 3 business days.", "sources": ["warranty-damaged-items.md"]}
+{"id": "q42", "question": "How much does an out-of-warranty repair cost?", "expected_answer": "A flat 25 USD plus parts.", "sources": ["warranty-damaged-items.md"]}
+{"id": "q43", "question": "How long is a password reset link valid?", "expected_answer": "30 minutes.", "sources": ["account-privacy.md"]}
+{"id": "q44", "question": "How many loyalty points do I earn per dollar and what are they worth?", "expected_answer": "1 point per dollar; 100 points = 5 USD off.", "sources": ["account-privacy.md"]}
+{"id": "q45", "question": "What are your support team's hours?", "expected_answer": "Monday to Friday 8 AM to 8 PM Eastern and Saturday 9 AM to 5 PM.", "sources": ["account-privacy.md"]}
+{"id": "q46", "question": "Do you have a physical store in Chicago?", "expected_answer": "I don't know", "sources": [], "answerable": false}
+{"id": "q47", "question": "What is the CEO's name?", "expected_answer": "I don't know", "sources": [], "answerable": false}
+{"id": "q48", "question": "Do you offer student discounts?", "expected_answer": "I don't know", "sources": [], "answerable": false}
+{"id": "q49", "question": "Can I get my order gift wrapped?", "expected_answer": "I don't know", "sources": [], "answerable": false}
+{"id": "q50", "question": "Are your products vegan?", "expected_answer": "I don't know", "sources": [], "answerable": false}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acme Outfitters — Gear for every trail</title>
+    <style>
+      :root {
+        --ink: #0f172a;
+        --muted: #64748b;
+        --line: #e2e8f0;
+        --bg: #fafaf9;
+        --accent: #4f46e5;
+        --accent-2: #0f766e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; text-decoration: none; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+      .promo { background: var(--ink); color: #e2e8f0; text-align: center; font-size: 13px; padding: 8px 16px; }
+      header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+      header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+      .logo { font-weight: 800; letter-spacing: -0.02em; font-size: 20px; display: flex; align-items: center; gap: 8px; }
+      .logo span { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, #0f766e, #22c55e); color: #fff; font-size: 16px; }
+      nav { display: flex; gap: 24px; font-size: 14px; color: var(--muted); }
+      nav a:hover { color: var(--ink); }
+      .cart { font-size: 14px; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; background: #fff; }
+      .hero { padding: 64px 0 48px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+      .eyebrow { display: inline-block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-2); background: #ccfbf1; padding: 4px 10px; border-radius: 999px; }
+      h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.035em; margin: 16px 0; }
+      .lead { font-size: 18px; color: var(--muted); max-width: 520px; line-height: 1.6; }
+      .ctas { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+      .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 600; font-size: 15px; border: 1px solid transparent; cursor: pointer; }
+      .btn-dark { background: var(--ink); color: #fff; }
+      .btn-light { background: #fff; border-color: var(--line); }
+      .hero-art { aspect-ratio: 1 / 1; border-radius: 28px; background: radial-gradient(circle at 30% 20%, #fde68a, transparent 40%), linear-gradient(160deg, #0f766e 0%, #134e4a 55%, #0f172a 100%); position: relative; overflow: hidden; display: grid; place-items: center; font-size: 140px; box-shadow: 0 30px 60px -20px rgba(15, 118, 110, 0.5); }
+      .hero-art .badge { position: absolute; left: 20px; bottom: 20px; background: rgba(255,255,255,0.92); border-radius: 14px; padding: 12px 14px; font-size: 13px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+      .hero-art .badge b { display: block; font-size: 15px; }
+      .perks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 8px 0 48px; }
+      .perk { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; font-size: 14px; color: var(--muted); }
+      .perk b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 4px; }
+      h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 20px; }
+      .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding-bottom: 64px; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+      .card:hover { transform: translateY(-3px); box-shadow: 0 18px 30px -18px rgba(15, 23, 42, 0.35); }
+      .thumb { aspect-ratio: 4 / 3; display: grid; place-items: center; font-size: 64px; }
+      .t1 { background: linear-gradient(135deg, #fef3c7, #fdba74); }
+      .t2 { background: linear-gradient(135deg, #dbeafe, #93c5fd); }
+      .t3 { background: linear-gradient(135deg, #dcfce7, #86efac); }
+      .t4 { background: linear-gradient(135deg, #fce7f3, #f9a8d4); }
+      .info { padding: 14px 16px 18px; }
+      .info h3 { margin: 0; font-size: 15px; }
+      .info p { margin: 4px 0 10px; font-size: 13px; color: var(--muted); }
+      .row { display: flex; justify-content: space-between; align-items: center; }
+      .price { font-weight: 700; }
+      .add { font-size: 13px; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; cursor: pointer; font-weight: 600; }
+      .add:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+      .help { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 64px; }
+      .help p { color: var(--muted); margin: 6px 0 0; }
+      footer { border-top: 1px solid var(--line); background: #fff; padding: 32px 0; font-size: 13px; color: var(--muted); }
+      footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+      @media (max-width: 900px) {
+        .hero { grid-template-columns: 1fr; padding-top: 40px; }
+        .grid { grid-template-columns: repeat(2, 1fr); }
+        nav { display: none; }
+        .help { flex-direction: column; align-items: flex-start; }
+      }
+      @media (max-width: 520px) {
+        .grid, .perks { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="promo">Free standard shipping on orders over $50 · 30-day returns</div>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="#"><span>⛰</span>Acme Outfitters</a>
+        <nav>
+          <a href="#">New in</a><a href="#">Footwear</a><a href="#">Jackets</a><a href="#">Packs</a><a href="#">Sale</a>
+        </nav>
+        <a class="cart" href="#">🛒 Cart (0)</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Autumn collection</span>
+          <h1>Gear built for the long way round.</h1>
+          <p class="lead">Waterproof jackets, trail shoes and packs tested on real mountains, with a 1-year warranty on every pair of boots.</p>
+          <div class="ctas">
+            <a class="btn btn-dark" href="#shop">Shop the collection →</a>
+            <button class="btn btn-light" onclick="window.SupportDesk && window.SupportDesk.open()">💬 Ask our assistant</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          🏔️
+          <div class="badge"><b>4.8 ★ average rating</b>from 12,000+ hikers</div>
+        </div>
+      </section>
+
+      <section class="perks">
+        <div class="perk"><b>🚚 Ships today</b>Order before 2 PM ET for same-day dispatch.</div>
+        <div class="perk"><b>↩️ 30-day returns</b>Free returns for US customers, no questions asked.</div>
+        <div class="perk"><b>🛡️ 1–2 year warranty</b>On footwear, outerwear and packs.</div>
+      </section>
+
+      <section id="shop">
+        <h2>Bestsellers</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb t1">👟</div>
+            <div class="info"><h3>Trail Runner Shoes</h3><p>Grippy, light, quick-drying</p><div class="row"><span class="price">$89</span><button class="add">Add to cart</button></div></div>
+          </article>
+          <article class="card">
+            <div class="thumb t2">🧥</div>
+            <div class="info"><h3>Storm Rain Jacket</h3><p>3-layer waterproof shell</p><div class="row"><span class="price">$129</span><button class="add">Add to cart</button></div></div>
+          </article>
+          <article class="card">
+            <div class="thumb t3">🎒</div>
+            <div class="info"><h3>Summit Daypack 24L</h3><p>2-year warranty</p><div class="row"><span class="price">$59</span><button class="add">Add to cart</button></div></div>
+          </article>
+          <article class="card">
+            <div class="thumb t4">🥾</div>
+            <div class="info"><h3>Ridge Hiking Boots</h3><p>Leather, Vibram sole</p><div class="row"><span class="price">$149</span><button class="add">Add to cart</button></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="help">
+        <div>
+          <h2 style="margin: 0">Questions about an order?</h2>
+          <p>Our AI assistant answers instantly in your language, tracks orders, and hands you to a human whenever you like.</p>
+        </div>
+        <button class="btn btn-dark" onclick="window.SupportDesk && window.SupportDesk.open()">Chat with us</button>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© Acme Outfitters (demo store)</span>
+        <span>Shipping · Returns · Warranty · Privacy</span>
+      </div>
+    </footer>
+
+    <!-- SupportDesk AI widget: this one line is all a store needs -->
+    <script src="/widget.js" data-company="acme" data-color="#0f766e" data-title="Acme Outfitters support" async></script>
+  </body>
+</html>

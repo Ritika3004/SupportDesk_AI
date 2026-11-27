@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+eval/results/
+.fastembed_cache/
+frontend/node_modules/
+frontend/dist/
