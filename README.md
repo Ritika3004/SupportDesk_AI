@@ -11,6 +11,7 @@ Grounded answers with citations · order and refund tools · human handoff · mu
 ![PostgreSQL](https://img.shields.io/badge/Postgres-pgvector-4169E1?logo=postgresql&logoColor=white)
 ![Claude](https://img.shields.io/badge/LLM-Claude-D97757)
 ![Tests](https://img.shields.io/badge/tests-50%20passing-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 </div>
 
@@ -19,6 +20,7 @@ Grounded answers with citations · order and refund tools · human handoff · mu
 ## Table of contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Architecture](#architecture)
 - [Tech stack](#tech-stack)
@@ -32,6 +34,7 @@ Grounded answers with citations · order and refund tools · human handoff · mu
 - [Design decisions](#design-decisions)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
+- [License](#license)
 
 ---
 
@@ -42,6 +45,20 @@ SupportDesk AI answers customer questions from a company's own help-center docum
 Several companies can share one deployment, and each company's data is isolated at the database layer. Customers can reach the bot through the web app, a one-line embeddable website widget, email or WhatsApp. Support teams get a console with an inbox, tickets, a knowledge base, analytics, and a view of the questions the bot couldn't answer.
 
 The whole stack also runs **fully offline** with a deterministic fake LLM and local embeddings, so tests, CI and demos don't need an API key.
+
+## Screenshots
+
+**Customer chat** — cited answers, order lookup and order sidebar
+
+![Customer chat](docs/screenshots/chat-dark.png)
+
+**Admin console** — live metrics, CSAT, channels and escalations
+
+![Admin overview](docs/screenshots/admin-overview-dark.png)
+
+**Sign in** — demo accounts for customer, agent and admin
+
+![Login page](docs/screenshots/login.png)
 
 ## Features
 
@@ -338,3 +355,7 @@ SupportDesk-AI/
 2. Install hooks: `pre-commit install`
 3. Make sure `pytest` and `ruff check .` pass
 4. Open a pull request
+
+## License
+
+Released under the [MIT License](LICENSE).
