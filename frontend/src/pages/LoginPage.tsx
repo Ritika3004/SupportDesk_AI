@@ -48,7 +48,7 @@ export default function LoginPage() {
         <div className="relative">
           <Logo />
         </div>
-        <div className="relative mt-auto max-w-md">
+        <div className="relative my-auto max-w-md py-10">
           <h2 className="text-4xl font-semibold leading-tight tracking-tight">
             Resolve 2,000 tickets a day — <span className="bg-gradient-to-r from-brand-300 to-violet-300 bg-clip-text text-transparent">without the queue.</span>
           </h2>

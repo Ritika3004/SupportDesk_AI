@@ -48,6 +48,10 @@ The whole stack also runs **fully offline** with a deterministic fake LLM and lo
 
 ## Screenshots
 
+**Sign in** — demo accounts for customer, agent and admin
+
+![Login page](docs/screenshots/login.png)
+
 **Customer chat** — cited answers, order lookup and order sidebar
 
 ![Customer chat](docs/screenshots/chat-dark.png)
@@ -55,10 +59,6 @@ The whole stack also runs **fully offline** with a deterministic fake LLM and lo
 **Admin console** — live metrics, CSAT, channels and escalations
 
 ![Admin overview](docs/screenshots/admin-overview-dark.png)
-
-**Sign in** — demo accounts for customer, agent and admin
-
-![Login page](docs/screenshots/login.png)
 
 ## Features
 
