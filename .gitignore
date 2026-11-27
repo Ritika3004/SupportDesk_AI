@@ -9,3 +9,4 @@ eval/results/
 .fastembed_cache/
 frontend/node_modules/
 frontend/dist/
+.env.example
